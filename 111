@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartBob-333 Circuit Board</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom font for a clean look */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 flex items-center justify-center min-h-screen p-4">
+    <div class="max-w-4xl w-full bg-white shadow-2xl rounded-xl p-8 transform hover:scale-[1.01] transition duration-300">
+        <header class="text-center mb-8">
+            <h1 class="text-4xl font-extrabold text-blue-800 tracking-tight">
+                SmartBob-333 Circuit Board Overview
+            </h1>
+            <p class="mt-2 text-lg text-gray-500">
+                Detailed view of the electronic components and layout.
+            </p>
+        </header>
+
+        <figure class="flex justify-center">
+            <!--
+            The image is embedded here as a base64 data URI to make the file self-contained.
+            The runtime environment will automatically convert the uploaded file into its base64 string
+            at this exact location in the file.
+            -->
+            <img 
+                src="data:image/jpeg;base64,[[uploaded:SmartBob-333.jpg-d6017316-84d5-438d-8b52-42620d577cab]]" 
+                alt="A high-resolution image of the SmartBob-333 electronic circuit board, showing the microcontroller, resistors, capacitors, and terminal blocks."
+                class="rounded-lg border-4 border-gray-200 shadow-xl max-w-full h-auto transition duration-500 ease-in-out hover:shadow-3xl"
+            />
+        </figure>
+
+        <footer class="mt-8 pt-4 border-t border-gray-100 text-center">
+            <p class="text-sm text-gray-400">
+                This image displays the core component for a remote inventory monitoring system.
+            </p>
+            <div class="flex flex-wrap justify-center space-x-4 mt-2 text-xs text-gray-500">
+                <span class="py-1 px-3 bg-blue-50 rounded-full">Microchip PIC16F987</span>
+                <span class="py-1 px-3 bg-blue-50 rounded-full">Bit Address DIP Switch</span>
+                <span class="py-1 px-3 bg-blue-50 rounded-full">Terminal Connectors</span>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
